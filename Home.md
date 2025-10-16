@@ -1,4 +1,4 @@
-# Welcome to the sigmas wiki!
+# Welcome to the [Placeholder app name] wiki!
 This is the wiki for team sigmas CMPUT 301 project.
 
 

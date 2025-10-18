@@ -2,5 +2,5 @@
 * Part 2
 
 CRC cards
-![alt](https://imgur.com/a/EavwrKe)
+[text](https://imgur.com/a/EavwrKe)
 

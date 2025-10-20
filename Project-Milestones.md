@@ -1,5 +1,25 @@
-* Part 1
-* Part 2
-
-[CRC Cards](https://github.com/CMPUT301F25sigmas/sigmas-project/wiki/CRC-Cards)
+#  Part 1
+Stories prioritized for Part 1:
+* [US 01.01.01 As an entrant, I want to join the waiting list for a specific event](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/49)
+* [US 01.01.02 As an entrant, I want to leave the waiting list for a specific event](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/52)
+* [US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/60)
+* [US 01.02.02 As an entrant I want to update information such as name, email and contact information on my profile](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/58)
+* [US 01.04.01 As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery)](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/66)
+* [US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery)](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/68)
+* [US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admins](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/69)
+* [US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app.](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/3)
+* [US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/5)
+* [US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from.](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/9)
+* [US 02.02.03 As an organizer I want to enable or disable the geolocation requirement for my event.](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/12)
+* [US 02.03.01 As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list.](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/15)
+* [US 02.04.01 As an organizer I want to upload an event poster to the event details page to provide visual information to entrants.](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/17)
+* [US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants.](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/19)
+* [US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events.](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/21)
+* [US 02.05.02 As an organizer I want to set the system to sample a specified number of attendees to register for the event.](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/71)
+* [US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation.](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/73)
+* [US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/93)
+* [US 02.07.02 As an organizer I want to send notifications to all selected entrants](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/96)
+* [US 02.07.03 As an organizer I want to send a notification to all cancelled entrants](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/99)
+* [US 03.08.01 As an administrator, I want to review logs of all notifications sent to entrants by organizers.](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/47)
+#  Part 2
 

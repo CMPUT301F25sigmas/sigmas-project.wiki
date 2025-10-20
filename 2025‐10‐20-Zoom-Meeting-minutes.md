@@ -13,7 +13,7 @@ Nick
 
 Uday
 
-#Agenda:
+# Agenda:
 
 •	How is project part 2 coming?
 
@@ -23,7 +23,7 @@ Uday
 
 •	Put backlog into milestones
 
-#Discussions:
+# Discussions:
 
 •	CRCs are done.
 

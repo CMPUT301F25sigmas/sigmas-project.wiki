@@ -9,6 +9,7 @@ All flows were created with the user stories as guidance.
 
 # Entrant Flow
 <img width="161" height="372" alt="Welcome page" src="https://github.com/user-attachments/assets/84f97873-b803-4ff2-9db8-0c15e0e9b1f2" />
+<img width="161" height="372" alt="sign-up" src="https://github.com/user-attachments/assets/805bb3e9-959c-45e4-9dc5-2b1d4a3f99c6" />
 <img width="161" height="372" alt="Screenshot 2025-10-21 044553" src="https://github.com/user-attachments/assets/2db6d72a-b5ce-4fa0-a7e3-af9ea79d79b4" />
 <img width="161" height="372" alt="Screenshot 2025-10-21 044710" src="https://github.com/user-attachments/assets/da2ad606-2cd3-43eb-93fc-0105e76bb3ee" />
 <img width="175" height="372" alt="past" src="https://github.com/user-attachments/assets/f1a7d350-94c4-47d1-a97e-040f3d777c7d" />
@@ -37,6 +38,8 @@ This flow is available to use at [figma](https://www.figma.com/proto/RHM7ZRqh6uY
 3. From the notifications frame tapping on the notification will take you to the event details page to accept/decline, rejoin an event if you are notififed of someone dropping out 
 
 # Organiser Flow
+<img width="161" height="372" alt="Welcome page" src="https://github.com/user-attachments/assets/84f97873-b803-4ff2-9db8-0c15e0e9b1f2" />
+<img width="161" height="372" alt="sign-up" src="https://github.com/user-attachments/assets/2f0aec24-4acb-4045-9bb7-bc6c13f6b2be" />
 <img width="161" height="372" alt="Organisewr dash" src="https://github.com/user-attachments/assets/5ff7c8ae-ba4b-4c84-a6ae-e30fe7502f5e" />
 <img width="161" height="372" alt="Organiser dash active" src="https://github.com/user-attachments/assets/9c74d730-9df3-4ac0-894b-ab254c403690" />
 <img width="161" height="372" alt="Event creation" src="https://github.com/user-attachments/assets/0e24ee10-9e30-4a0b-a05f-6741bc8437fd" />
@@ -62,6 +65,8 @@ By clicking on an event you can go to the manage events frame.
 
 
 # Admin Flow
+<img width="161" height="372" alt="Welcome page" src="https://github.com/user-attachments/assets/84f97873-b803-4ff2-9db8-0c15e0e9b1f2" />
+<img width="184" height="414" alt="sign-up" src="https://github.com/user-attachments/assets/a2cb63ca-5216-4aac-b99f-2e77703b7f74" />
 <img width="161" height="372" alt="Home page" src="https://github.com/user-attachments/assets/d60ef78a-24bd-47f6-a6a7-075f04a3afac" />
 <img width="161" height="372" alt="Image_1" src="https://github.com/user-attachments/assets/e159fee8-b3f5-4b83-9390-791ac1343269" />
 <img width="161" height="372" alt="Organiser" src="https://github.com/user-attachments/assets/48f22e7e-7f4f-4707-9610-c83289be2bfc" />

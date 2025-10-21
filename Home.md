@@ -1,4 +1,4 @@
-# Welcome to the [Placeholder app name] wiki!
+# Welcome to the Atlas Events wiki!
 This is the wiki for team sigmas CMPUT 301 project.
 
 

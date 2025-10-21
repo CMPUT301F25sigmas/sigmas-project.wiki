@@ -1,4 +1,4 @@
-#  Part 1
+#  Part 3 (Half-way checkpoints)
 Stories prioritized for Part 1:
 * [US 01.01.01 As an entrant, I want to join the waiting list for a specific event](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/49)
 * [US 01.01.02 As an entrant, I want to leave the waiting list for a specific event](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/52)
@@ -23,5 +23,5 @@ Stories prioritized for Part 1:
 * [US 02.07.02 As an organizer I want to send notifications to all selected entrants](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/96)
 * [US 02.07.03 As an organizer I want to send a notification to all cancelled entrants](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/99)
 * [US 03.08.01 As an administrator, I want to review logs of all notifications sent to entrants by organizers.](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/47)
-#  Part 2
+#  Part 4 (Final Milestone)
 

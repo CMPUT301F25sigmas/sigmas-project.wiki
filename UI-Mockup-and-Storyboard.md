@@ -25,6 +25,9 @@ All flows were created with the user stories as guidance.
 <img width="161" height="372" alt="Settings" src="https://github.com/user-attachments/assets/438b28a3-c581-47b0-9afd-7a20d380837d" />
 <img width="161" height="372" alt="profile" src="https://github.com/user-attachments/assets/01024668-8c1d-4a12-aed6-e6b9848d86be" />
 
+# Entrant Flow Storyboard
+<img width="1072" height="797" alt="Screenshot 2025-10-20 200136" src="https://github.com/user-attachments/assets/fd16ca4e-5201-4f34-a13e-7b9fde9519af"/>
+<br>This flow is available to use at [figma](https://www.figma.com/proto/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=3-3&p=f&t=Uq7Y4zw0mexZj02N-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A3).
 
 # Organiser Flow
 <img width="161" height="372" alt="Organisewr dash" src="https://github.com/user-attachments/assets/5ff7c8ae-ba4b-4c84-a6ae-e30fe7502f5e" />
@@ -37,6 +40,10 @@ All flows were created with the user stories as guidance.
 <img width="161" height="372" alt="Noti hist" src="https://github.com/user-attachments/assets/2225f7f1-3aa7-4814-869d-9efddbfa9c4c" />
 <img width="161" height="372" alt="Profile page" src="https://github.com/user-attachments/assets/6cb31b31-5672-4c36-870c-bb8d031b342f" />
 <img width="161" height="372" alt="Settings" src="https://github.com/user-attachments/assets/c098109b-21b5-4b44-9622-fe7ef182347c" />
+
+# Organizer Flow Storyboard
+<img width="1280" height="762" alt="Screenshot 2025-10-20 200345" src="https://github.com/user-attachments/assets/f345971a-3889-4800-8371-8a87003feacd"/>
+<br>This flow is available to use at [figma](https://www.figma.com/proto/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=226-1639&p=f&t=Uq7Y4zw0mexZj02N-0&scaling=scale-down&content-scaling=fixed&page-id=65%3A1357&starting-point-node-id=226%3A1639).
 
 # Admin Flow
 <img width="161" height="372" alt="Home page" src="https://github.com/user-attachments/assets/d60ef78a-24bd-47f6-a6a7-075f04a3afac" />
@@ -51,3 +58,7 @@ All flows were created with the user stories as guidance.
 <img width="161" height="372" alt="Image_3" src="https://github.com/user-attachments/assets/616408ca-6122-4555-91ba-a0505e1c93e1" />
 <img width="161" height="372" alt="Organiser_3" src="https://github.com/user-attachments/assets/a2209ac4-8181-4a37-ae0a-114fe61f9e69" />
 <img width="161" height="372" alt="Profile deatils" src="https://github.com/user-attachments/assets/47141cba-a639-4258-aa48-61080c59c96b" />
+
+# Admin Flow Storyboard
+<img width="613" height="776" alt="Screenshot 2025-10-20 200628" src="https://github.com/user-attachments/assets/950d2b07-625e-4bc2-bd87-ba80ef1878f7" />
+<br>This flow is available to use at [figma](https://www.figma.com/proto/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=222-2307&t=Uq7Y4zw0mexZj02N-0&scaling=scale-down&content-scaling=fixed&page-id=86%3A1091&starting-point-node-id=222%3A2307).

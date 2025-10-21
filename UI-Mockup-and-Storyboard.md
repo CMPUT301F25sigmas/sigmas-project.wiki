@@ -27,7 +27,8 @@ All flows were created with the user stories as guidance.
 
 # Entrant Flow Storyboard
 <img width="1072" height="797" alt="Screenshot 2025-10-20 200136" src="https://github.com/user-attachments/assets/fd16ca4e-5201-4f34-a13e-7b9fde9519af"/>
-<br> This flow is available to use at [figma](https://www.figma.com/proto/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=3-3&p=f&t=Uq7Y4zw0mexZj02N-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A3/).
+
+This flow is available to use at [figma](https://www.figma.com/proto/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=3-3&p=f&t=Uq7Y4zw0mexZj02N-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A3/).
 
 1. The home frame has a side navigation rail with buttons to  Profile page, search events, QR reader, Notifications and settings, there is also a past events chip to look at previous events. Clicking on the event should take you to the event details page.
 
@@ -49,7 +50,8 @@ All flows were created with the user stories as guidance.
 
 # Organizer Flow Storyboard
 <img width="1280" height="762" alt="Screenshot 2025-10-20 200345" src="https://github.com/user-attachments/assets/f345971a-3889-4800-8371-8a87003feacd"/>
-<br>This flow is available to use at [figma](https://www.figma.com/proto/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=226-1639&p=f&t=Uq7Y4zw0mexZj02N-0&scaling=scale-down&content-scaling=fixed&page-id=65%3A1357&starting-point-node-id=226%3A1639/).
+
+This flow is available to use at [figma](https://www.figma.com/proto/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=226-1639&p=f&t=Uq7Y4zw0mexZj02N-0&scaling=scale-down&content-scaling=fixed&page-id=65%3A1357&starting-point-node-id=226%3A1639/).
 
 1. The Organiser Dashboard Frame has a side navigation rail with buttons to the profile page, settings, create events, as well as a dedicated create event button if no actrive events are displayed
 
@@ -75,7 +77,8 @@ By clicking on an event you can go to the manage events frame.
 
 # Admin Flow Storyboard
 <img width="613" height="776" alt="Screenshot 2025-10-20 200628" src="https://github.com/user-attachments/assets/950d2b07-625e-4bc2-bd87-ba80ef1878f7" />
-<br>This flow is available to use at [figma](https://www.figma.com/proto/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=222-2307&t=Uq7Y4zw0mexZj02N-0&scaling=scale-down&content-scaling=fixed&page-id=86%3A1091&starting-point-node-id=222%3A2307/).
+
+This flow is available to use at [figma](https://www.figma.com/proto/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=222-2307&t=Uq7Y4zw0mexZj02N-0&scaling=scale-down&content-scaling=fixed&page-id=86%3A1091&starting-point-node-id=222%3A2307/).
 
 1. The home page frame has a side navigation rail with buttons to go to images, organisers and profiles, the events listed have a three dots to take you to the event details frame or delete it. 
 

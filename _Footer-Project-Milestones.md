@@ -1,3 +1,5 @@
+# Project Milestones
+
 * Part 1
     * [Team members](https://github.com/CMPUT301F25sigmas/sigmas-project/wiki#meet-the-team)
 * Part 2

@@ -27,7 +27,7 @@ All flows were created with the user stories as guidance.
 <img width="161" height="372" alt="profile" src="https://github.com/user-attachments/assets/01024668-8c1d-4a12-aed6-e6b9848d86be" />
 
 # Entrant Flow Storyboard
-<img width="1072" height="797" alt="Screenshot 2025-10-20 200136" src="https://github.com/user-attachments/assets/fd16ca4e-5201-4f34-a13e-7b9fde9519af"/>
+<img height="797" alt="Screenshot 2025-10-20 200136" src="https://github.com/user-attachments/assets/fd16ca4e-5201-4f34-a13e-7b9fde9519af"/>
 
 This flow is available to use at [figma](https://www.figma.com/proto/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=3-3&p=f&t=Uq7Y4zw0mexZj02N-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A3/).
 
@@ -52,7 +52,7 @@ This flow is available to use at [figma](https://www.figma.com/proto/RHM7ZRqh6uY
 <img width="161" height="372" alt="Settings" src="https://github.com/user-attachments/assets/c098109b-21b5-4b44-9622-fe7ef182347c" />
 
 # Organizer Flow Storyboard
-<img width="1280" height="762" alt="Screenshot 2025-10-20 200345" src="https://github.com/user-attachments/assets/f345971a-3889-4800-8371-8a87003feacd"/>
+<img height="762" alt="Screenshot 2025-10-20 200345" src="https://github.com/user-attachments/assets/f345971a-3889-4800-8371-8a87003feacd"/>
 
 This flow is available to use at [figma](https://www.figma.com/proto/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=226-1639&p=f&t=Uq7Y4zw0mexZj02N-0&scaling=scale-down&content-scaling=fixed&page-id=65%3A1357&starting-point-node-id=226%3A1639/).
 
@@ -66,7 +66,7 @@ By clicking on an event you can go to the manage events frame.
 
 # Admin Flow
 <img width="161" height="372" alt="Welcome page" src="https://github.com/user-attachments/assets/84f97873-b803-4ff2-9db8-0c15e0e9b1f2" />
-<img width="184" height="414" alt="sign-up" src="https://github.com/user-attachments/assets/a2cb63ca-5216-4aac-b99f-2e77703b7f74" />
+<img width="161" height="372" alt="sign-up" src="https://github.com/user-attachments/assets/a2cb63ca-5216-4aac-b99f-2e77703b7f74" />
 <img width="161" height="372" alt="Home page" src="https://github.com/user-attachments/assets/d60ef78a-24bd-47f6-a6a7-075f04a3afac" />
 <img width="161" height="372" alt="Image_1" src="https://github.com/user-attachments/assets/e159fee8-b3f5-4b83-9390-791ac1343269" />
 <img width="161" height="372" alt="Organiser" src="https://github.com/user-attachments/assets/48f22e7e-7f4f-4707-9610-c83289be2bfc" />
@@ -81,7 +81,7 @@ By clicking on an event you can go to the manage events frame.
 <img width="161" height="372" alt="Profile deatils" src="https://github.com/user-attachments/assets/47141cba-a639-4258-aa48-61080c59c96b" />
 
 # Admin Flow Storyboard
-<img width="613" height="776" alt="Screenshot 2025-10-20 200628" src="https://github.com/user-attachments/assets/950d2b07-625e-4bc2-bd87-ba80ef1878f7" />
+<img width="643" height="776" alt="Screenshot 2025-10-20 200628" src="https://github.com/user-attachments/assets/950d2b07-625e-4bc2-bd87-ba80ef1878f7" />
 
 This flow is available to use at [figma](https://www.figma.com/proto/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=222-2307&t=Uq7Y4zw0mexZj02N-0&scaling=scale-down&content-scaling=fixed&page-id=86%3A1091&starting-point-node-id=222%3A2307/).
 

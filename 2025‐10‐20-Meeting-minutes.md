@@ -1,17 +1,17 @@
 
 # Attendance:
 
-Angad 
+Naser ✅
 
-Lucas
+Uday✅
 
-Muaz
+Nick✅
 
-Naser
+Lucas✅
 
-Nick
+Muaz✅
 
-Uday
+Angad✅
 
 # Agenda:
 

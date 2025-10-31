@@ -31,7 +31,7 @@ Grouped stories based on their relationship <br>
 
 * UI xmls implemented in material UI by nasser 
 
-* Angad and nick: main event creation, joining and leaving + lottery system
+* Angad, lucas and nick: main event creation, joining and leaving + lottery system
 * nasser: views, general UI
 * uday: user profile + image flow
 * muaaz: notifications

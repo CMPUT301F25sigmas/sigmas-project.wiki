@@ -1,4 +1,3 @@
-#  Part 3 (Half-way checkpoints)
 Stories implemented:
 * [US 01.01.01 As an entrant, I want to join the waiting list for a specific event](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/49)
 * [US 01.01.02 As an entrant, I want to leave the waiting list for a specific event](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/52)
@@ -25,5 +24,3 @@ Stories implemented:
 * [US 03.01.01 As an administrator, I want to be able to remove events](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/38)
 * [US 03.04.01 As an administrator, I want to be able to browse events](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/32)
 * [US 03.08.01 As an administrator, I want to review logs of all notifications sent to entrants by organizers](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/47)
-#  Part 4 (Final Milestone)
-

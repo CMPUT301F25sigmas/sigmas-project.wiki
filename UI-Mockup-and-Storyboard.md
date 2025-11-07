@@ -84,7 +84,8 @@ By clicking on an event you can go to the manage events frame.
 <img width="161" height="372" alt="Profile deatils" src="https://github.com/user-attachments/assets/47141cba-a639-4258-aa48-61080c59c96b" />
 
 # Admin Flow Storyboard
-<img width="643" height="776" alt="Screenshot 2025-10-20 200628" src="https://github.com/user-attachments/assets/950d2b07-625e-4bc2-bd87-ba80ef1878f7" />
+<img width="1670" height="800" alt="Slice 1" src="https://github.com/user-attachments/assets/3e29cf3c-6ae9-40b1-99ff-b5a8bcf707e9" />
+
 
 This flow is available to use at [figma](https://www.figma.com/proto/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=222-2307&t=Uq7Y4zw0mexZj02N-0&scaling=scale-down&content-scaling=fixed&page-id=86%3A1091&starting-point-node-id=222%3A2307/).
 

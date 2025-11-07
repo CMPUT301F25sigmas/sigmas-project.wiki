@@ -1,15 +1,22 @@
 
+###  This Wiki page displays the UI layouts for Project part 3. Hence, documenting the evolution from our UI mockup in part 2 all the way till the final product.
+----------------------------
 
+# **Organiser UI Notes**
 
-# **Organiser flow**
+We start from the sign-in page, you can enter your credentials or click sign-up and create an account as either an entrant or organiser (For now we have separated our users into Entrants and Organisers) there is simple functionality to check and notify if username/passwords mismatch. Successful log-in takes us to the main dashboard. 
 
-For the UI we have mostly stuck very close to the UI mockup from Project part 2. In this Wiki page we will show the functioning UI layouts we have made for this project part, and show their flow.
+The side navigation rail on the organiser's dashboard has buttons linking to the create event UI (has functionality to generate a QR code and upload a poster). Once created the event shows up on the dashboard as a title card with a small edit button. Tapping on the title card takes you to the manage event UI page with functioning a waitlist (Lottery, show map and notify are placeholders).
 
-Making our way from the sign-in page with simple functionality to check and notify if username/passwords mismatch we land at the dashboard UI (For now we have separated our users into Entrants and Organisers). Current functionality for an organiser is to create an event (with poster) and generate a QR code. Once created the event shows up on his screen as a card. Tapping on it should take you to the manage event UI where he can view the waitlist (Lottery and map functionality not implemented for this part). 
+**Note** We have decided to handle all organiser notifications through the notification center UI. Lottery and Map User Stories not picked for this part
 
-Notify button is redundant. Organiser has to tap on notification center from where he can tap on any of his current events to send out a customised notification to either "Chosen Entrants", "Cancellees" or "Waitees". within the notification center the organiser can tap on the purple notification button to see all notifications he has sent out (filtering not apllied yet).
+Tapping on the edit button takes the user back to the create event UI so that he can modify any event details
+
+The notification center displays all events run by the organiser. Tapping on a title card opens the compose notification UI, here a custom notification can be sent to "Wait-listed Entrants", "Chosen Entrants" and "Cancelled Entrants". The purple notification historu button displays all notifications the user has sent(No filters).
 
 Lastly, by tapping on the profile icon we arrive on a basic edit profile UI.
+
+# **Organiser flow**
 
 <img width="167" height="372" alt="Signin" src="https://github.com/user-attachments/assets/2d4adad1-c87b-4b5a-b42b-45efaa723793" />
 <img width="167" height="372" alt="Screenshot 2025-11-07 035027" src="https://github.com/user-attachments/assets/bfb6106f-3d7c-43fe-bd98-0a3373fa8653" />
@@ -30,12 +37,12 @@ Lastly, by tapping on the profile icon we arrive on a basic edit profile UI.
 
 
 
-# **Entrant Flow**
+# **Entrant UI Notes**
 
 
-Now if the user's credentials were saved as an entrant his application shall differ. On the side navigation rail there are three different functions. A search icon, a QR scanner(not implemented for this part) and notification history. The search page has no search functionality in this part and will simply display all of the events currently logged. 
+Now if the user's credentials were saved as an entrant his application shall differ. The entrant's dashboard side navigation rail has different functions. A search icon, a QR scanner(not implemented for this part) and notification history. The search page simply lists all events currently logged in our system there is no search functionality in this part. 
 
-Tapping on the event card takes the entrant to an event detail page where he can leave the waitlist, opt out of notifications (current implementation is a snackbar alert) so the user does not recieve notifications, but he can still tap on notification history and check any notifications sent to him. This way the user has silenced notifications but still has a way to check and keep himself informed. There is also an edit profile page much the same as organiser
+Tapping on the event card takes the entrant to an event detail page where he can leave the waitlist, opt out of notifications (mutes) so the user does not receive snack-bar alerts, but the notifications are still logged in notification history. There is also an edit profile page much the same as organiser
 
 
 <img width="167" height="372" alt="Screenshot_20251107_045813" src="https://github.com/user-attachments/assets/7c5053df-d047-48ce-a30b-a814ab93c288" />
@@ -51,9 +58,9 @@ Tapping on the event card takes the entrant to an event detail page where he can
 # **Entrant Storyboard**
 ![Slice 1 (5)](https://github.com/user-attachments/assets/2e8556d0-881b-44ce-8f5a-ba819fd65370)
 
-# **Admin Flow**
+# **Admin UI Notes**
 
-Now for project part 3 we did not select any user stories directly related to admin. However since we decided to pick up all of the notification user stories, we needed an admin interface for US 03.08.01. Hence a very simple copy-paste of organiser dashboard. The only functionality here is the notifications button to take us to a page where the admin can view all notifications log. At this time we have not added any filter options, and simply display all notifications from the firebase sub-collection.
+Now for project part 3 we did not select any user stories directly related to admin. However since we decided to pick up all of the notification user stories, we needed an admin interface for US 03.08.01. Hence a very simple copy-paste of organiser dashboard. The only functionality here is the notifications button to take us to a page where the admin can view all notifications log. At this time we have not added any filter options, and simply display all notifications from the firebase collection.
 
 <img width="167" height="372" alt="Screenshot_20251106_231220_AtlasEvents" src="https://github.com/user-attachments/assets/755114b7-9d7d-414c-8e46-f632a7dfb68a" />
 <img width="167 height="372" alt="Screenshot_20251106_231030_AtlasEvents" src="https://github.com/user-attachments/assets/2fbd1076-5ba7-4e0b-9dfd-9fc4d7b9cfc2" />

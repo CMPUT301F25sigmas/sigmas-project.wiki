@@ -3,7 +3,6 @@
 
 [No Activities](https://lucid.app/lucidchart/bddf25cf-7f6b-470f-8cc1-b98fb28aae8b/edit?invitationId=inv_32985fc8-d3e6-41d6-ac52-0c68723a86ae&page=0_0#)
 
-![Atlas UML Activites Included](https://github.com/user-attachments/assets/2ea97712-9ade-4e7a-9e6a-46bfb8581af3)
 
 
 

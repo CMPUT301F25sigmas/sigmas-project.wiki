@@ -52,7 +52,8 @@ This flow is available to use at [figma](https://www.figma.com/proto/RHM7ZRqh6uY
 <img width="161" height="372" alt="Settings" src="https://github.com/user-attachments/assets/c098109b-21b5-4b44-9622-fe7ef182347c" />
 
 # Organizer Flow Storyboard
-<img height="762" alt="Screenshot 2025-10-20 200345" src="https://github.com/user-attachments/assets/f345971a-3889-4800-8371-8a87003feacd"/>
+![Slice 1](https://github.com/user-attachments/assets/bd312748-0c54-4044-8c6f-86a997d4c8d1)
+
 
 This flow is available to use at [figma](https://www.figma.com/proto/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=226-1639&p=f&t=Uq7Y4zw0mexZj02N-0&scaling=scale-down&content-scaling=fixed&page-id=65%3A1357&starting-point-node-id=226%3A1639/).
 

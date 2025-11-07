@@ -4,4 +4,5 @@
 
 ![Atlas UML Activites Included](https://github.com/user-attachments/assets/2c89f16f-c923-44fb-afda-2930eaba2e54)
 
-![Atlas UML No Activities](https://github.com/user-attachments/assets/3a1ac5ad-8adc-48e0-bf7d-6c633b6f867b)
+![Atlas UML No Activities](https://github.com/user-attachments/assets/3f31e1e9-28fe-411c-98ca-acb928e67587)
+

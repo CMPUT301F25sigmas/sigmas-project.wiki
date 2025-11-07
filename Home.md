@@ -30,6 +30,7 @@ This is the wiki for team sigmas CMPUT 301 project.
     * 
 
 # Acknowledgements
+This Project used the following Third-Party resources:
 * The image compression algorithm used was obtained from GeeksForGeeks
   * [Link to the Article](https://www.geeksforgeeks.org/android/how-to-compress-image-in-android-before-uploading-it-to-firebase-storage/)
 * Bcrypt: A Password Hashing Library

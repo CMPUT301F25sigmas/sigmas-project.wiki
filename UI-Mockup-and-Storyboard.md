@@ -27,7 +27,8 @@ All flows were created with the user stories as guidance.
 <img width="161" height="372" alt="profile" src="https://github.com/user-attachments/assets/01024668-8c1d-4a12-aed6-e6b9848d86be" />
 
 # Entrant Flow Storyboard
-<img height="797" alt="Screenshot 2025-10-20 200136" src="https://github.com/user-attachments/assets/fd16ca4e-5201-4f34-a13e-7b9fde9519af"/>
+<img width="1350" height="1725" alt="Slice 2" src="https://github.com/user-attachments/assets/8647c7ec-2c4e-4b33-ba79-36d6335f62c0" />
+
 
 This flow is available to use at [figma](https://www.figma.com/proto/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=3-3&p=f&t=Uq7Y4zw0mexZj02N-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A3/).
 

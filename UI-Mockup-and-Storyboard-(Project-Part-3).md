@@ -35,6 +35,8 @@ Lastly, by tapping on the profile icon we arrive on a basic edit profile UI.
 # **Organiser Storyboard**
 ![Slice 1 (4)](https://github.com/user-attachments/assets/a776543f-9cab-460a-baab-3a966307f9ae)
 
+### [Figma link](https://www.figma.com/design/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=660-4095)
+-----------------------------------
 
 
 # **Entrant UI Notes**
@@ -57,6 +59,8 @@ Tapping on the event card takes the entrant to an event detail page where he can
 
 # **Entrant Storyboard**
 ![Slice 1 (5)](https://github.com/user-attachments/assets/2e8556d0-881b-44ce-8f5a-ba819fd65370)
+### [Figma link](https://www.figma.com/design/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=660-2450)
+-----------------------------------------------
 
 # **Admin UI Notes**
 
@@ -70,6 +74,11 @@ Now for project part 3 we did not select any user stories directly related to ad
 
 
 ![Slice 1 (6)](https://github.com/user-attachments/assets/1db35b8c-aabe-401c-b154-76ffcf2ff4a3)
+
+### [Figma Link](https://www.figma.com/design/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=664-5175)
+-----------------------------------------
+
+[CLICK HERE TO SEE THE FIRST UI MOCKUP AND STORYBOARD](https://github.com/CMPUT301F25sigmas/sigmas-project/wiki/UI-Mockup-and-Storyboard)
 
 
 

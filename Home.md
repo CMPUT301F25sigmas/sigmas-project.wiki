@@ -22,7 +22,8 @@ This is the wiki for team sigmas CMPUT 301 project.
     * [Product Backlog](https://github.com/CMPUT301F25sigmas/sigmas-project/issues)
     * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F25sigmas/sigmas-project/wiki/UI-Mockup-and-Storyboard)
 * Part 3
-    * 
+    * [UML Class Diagram](https://github.com/CMPUT301F25sigmas/sigmas-project/wiki/UML-Class-diagram)
+
 * Part 4
     * 
 

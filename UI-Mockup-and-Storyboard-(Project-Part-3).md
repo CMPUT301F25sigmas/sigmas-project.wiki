@@ -25,12 +25,12 @@ Lastly, by tapping on the profile icon we arrive on a basic edit profile UI.
 <img width="167" height="372" alt="Screenshot_20251107_045549" src="https://github.com/user-attachments/assets/c66ec020-4f85-4909-a5de-0a78a5a764d8" />
 
 
-# **Updated Storyboard for Organiser Flow**
+# **Organiser Storyboard**
 ![Slice 1 (4)](https://github.com/user-attachments/assets/a776543f-9cab-460a-baab-3a966307f9ae)
 
 
 
-**Entrant Flow**
+# **Entrant Flow**
 
 
 Now if the user's credentials were saved as an entrant his application shall differ. On the side navigation rail there are three different functions. A search icon, a QR scanner(not implemented for this part) and notification history. The search page has no search functionality in this part and will simply display all of the events currently logged. 
@@ -51,14 +51,16 @@ Tapping on the event card takes the entrant to an event detail page where he can
 # **Entrant Storyboard**
 ![Slice 1 (5)](https://github.com/user-attachments/assets/2e8556d0-881b-44ce-8f5a-ba819fd65370)
 
-# **Admin UI**
+# **Admin Flow**
 
+Now for project part 3 we did not select any user stories directly related to admin. However since we decided to pick up all of the notification user stories, we needed an admin interface for US 03.08.01. Hence a very simple copy-paste of organiser dashboard. The only functionality here is the notifications button to take us to a page where the admin can view all notifications log. At this time we have not added any filter options, and simply display all notifications from the firebase sub-collection.
 
 <img width="167" height="372" alt="Screenshot_20251106_231220_AtlasEvents" src="https://github.com/user-attachments/assets/755114b7-9d7d-414c-8e46-f632a7dfb68a" />
 <img width="167 height="372" alt="Screenshot_20251106_231030_AtlasEvents" src="https://github.com/user-attachments/assets/2fbd1076-5ba7-4e0b-9dfd-9fc4d7b9cfc2" />
 <img width="167" height="372" alt="Screenshot_20251106_230353_AtlasEvents" src="https://github.com/user-attachments/assets/4fe3ed40-165d-41d5-8da2-fed1c2380370" />
 
-# **Admin Flow**
+# **Admin Storyboard**
+
 
 ![Slice 1 (6)](https://github.com/user-attachments/assets/1db35b8c-aabe-401c-b154-76ffcf2ff4a3)
 

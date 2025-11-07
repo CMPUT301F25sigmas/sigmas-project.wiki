@@ -33,6 +33,11 @@ Lastly, by tapping on the profile icon we arrive on a basic edit profile UI.
 **Entrant Flow**
 
 
+Now if the user's credentials were saved as an entrant his application shall differ. On the side navigation rail there are three different functions. A search icon, a QR scanner(not implemented for this part) and notification history. The search page has no search functionality in this part and will simply display all of the events currently logged. 
+
+Tapping on the event card takes the entrant to an event detail page where he can leave the waitlist, opt out of notifications (current implementation is a snackbar alert) so the user does not recieve notifications, but he can still tap on notification history and check any notifications sent to him. This way the user has silenced notifications but still has a way to check and keep himself informed. There is also an edit profile page much the same as organiser
+
+
 <img width="167" height="372" alt="Screenshot_20251107_045813" src="https://github.com/user-attachments/assets/7c5053df-d047-48ce-a30b-a814ab93c288" />
 <img width="167" height="372" alt="Screenshot_20251107_045913" src="https://github.com/user-attachments/assets/86a9abe8-21b6-42fb-a7fd-2b5ece440dba" />
 <img width="167 height="372" alt="Screenshot_20251106_230353_AtlasEvents" src="https://github.com/user-attachments/assets/c342cb3b-f28f-4d43-a91b-1039358301e3" />

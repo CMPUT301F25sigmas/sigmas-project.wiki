@@ -5,9 +5,9 @@
 
 For the UI we have mostly stuck very close to the UI mockup from Project part 2. In this Wiki page we will show the functioning UI layouts we have made for this project part, and show their flow.
 
-Making our way from the sign-in page with simple functionality to check and notify if username/passwords mismatch we land at the dashboard UI.(For now we have separated our users into Entrants and Organisers) Current functionality for an organiser is to create an event (with poster) and generate a QR code. Once created the event shows up on his screen as a card. Tapping on it should take you to the manage event UI where he can view the waitlist (Lottery and map functionality not implemented for this part). 
+Making our way from the sign-in page with simple functionality to check and notify if username/passwords mismatch we land at the dashboard UI (For now we have separated our users into Entrants and Organisers). Current functionality for an organiser is to create an event (with poster) and generate a QR code. Once created the event shows up on his screen as a card. Tapping on it should take you to the manage event UI where he can view the waitlist (Lottery and map functionality not implemented for this part). 
 
-Notify button is redundant. Organiser has to tap on notification center from where he can tap on any of his current events to send out a customised notification to either "Chosen Entrants", "Cancelles" or "Waitees". within the notification center the organiser can tap on the purple notification button to see all notifications he has sent out (filtering not apllied yet).
+Notify button is redundant. Organiser has to tap on notification center from where he can tap on any of his current events to send out a customised notification to either "Chosen Entrants", "Cancellees" or "Waitees". within the notification center the organiser can tap on the purple notification button to see all notifications he has sent out (filtering not apllied yet).
 
 Lastly, by tapping on the profile icon we arrive on a basic edit profile UI.
 

@@ -33,3 +33,9 @@
 <img width="220" height="475.2" alt="Screenshot_20251107_050203" src="https://github.com/user-attachments/assets/085bb3b1-3b6a-4bf6-a054-851a7c4b03f3" />
 <img width="220" height="475.2" alt="Screenshot_20251107_050214" src="https://github.com/user-attachments/assets/ae2f5981-343d-4caa-894d-654039b59d12" />
 
+# **Entrant Storyboard**
+![Slice 1 (5)](https://github.com/user-attachments/assets/2e8556d0-881b-44ce-8f5a-ba819fd65370)
+
+
+
+

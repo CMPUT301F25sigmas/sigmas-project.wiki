@@ -29,6 +29,5 @@ This is the wiki for team sigmas CMPUT 301 project.
 * Part 4
     * 
 
-
-
-
+# Acknowledgements
+* The image compression algorithm used was obtained from GeeksForGeeks, available in this [article](https://www.geeksforgeeks.org/android/how-to-compress-image-in-android-before-uploading-it-to-firebase-storage/)

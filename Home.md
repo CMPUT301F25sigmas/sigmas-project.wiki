@@ -31,3 +31,4 @@ This is the wiki for team sigmas CMPUT 301 project.
 
 # Acknowledgements
 * The image compression algorithm used was obtained from GeeksForGeeks, available in this [article](https://www.geeksforgeeks.org/android/how-to-compress-image-in-android-before-uploading-it-to-firebase-storage/)
+* Password Hashing implemented using [Bcrypt](https://docs.spring.io/spring-security/site/docs/current/api/org/springframework/security/crypto/bcrypt/BCrypt.html)

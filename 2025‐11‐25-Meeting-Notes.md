@@ -21,5 +21,5 @@ Discussing the remaining Deliverables required for the final milestone and compl
 * Muaz is updating UI Mockups to match the app. (Naser will help).
 * Muaz will restructure the UML diagram.
 * Muaz created an Event Management Unit test that is not complete. Everyone should add tests to this file to test the whole flow.
-* Everyone is doing tests.
+* Everyone is doing tests and updating docs.
 

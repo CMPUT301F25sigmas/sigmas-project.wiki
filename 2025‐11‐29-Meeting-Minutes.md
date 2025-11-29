@@ -1,6 +1,16 @@
 ## Attendance
 
-everyone present
+Angad ✅
+
+Lucas ✅
+
+Muaz ✅
+
+Naser ✅
+
+Nick ✅
+
+Uday ✅
 
 ## Update
 Lucas and Naser working on google places for event location

@@ -1,3 +1,8 @@
+##  Attendance
+
+everyone present
+
+## Update
 Lucas and Naser working on google places for event location
 
 	Show addresses
@@ -10,7 +15,7 @@ Stories all done
 
 
 
-Tests left:
+## Tests left:
 
 Naser and Lucas - Maps and event address
 

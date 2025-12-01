@@ -53,6 +53,7 @@ Tapping on the event card takes the entrant to an event detail page where he can
 -----------------------------------------
 
 [CLICK HERE TO SEE THE FIRST UI MOCKUP AND STORYBOARD](https://github.com/CMPUT301F25sigmas/sigmas-project/wiki/UI-Mockup-and-Storyboard)
+
 [CLICK HERE TO SEE THE SECOND UI MOCKUP AND STORYBOARD](https://github.com/CMPUT301F25sigmas/sigmas-project/wiki/UI-Mockup-and-Storyboard-(Final))
 
 

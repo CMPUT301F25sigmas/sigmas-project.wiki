@@ -62,7 +62,8 @@ Tapping on the event card takes the entrant to an event detail page where he can
 
 # **Entrant Storyboard**
 -----------------------------------------------
-<img width="668" height="690" alt="image" src="https://github.com/user-attachments/assets/86464243-f00e-4d5a-8b73-9f9ac60b41e1" />
+<img width="2899" height="4826" alt="UI mockup   Storyboard sequences" src="https://github.com/user-attachments/assets/b3e38bf0-8da8-4ed8-a554-bebcd9b3e7e1" />
+
 
 ### [Figma Link](https://www.figma.com/design/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=74
 

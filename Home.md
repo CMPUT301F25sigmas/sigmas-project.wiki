@@ -27,7 +27,7 @@ This is the wiki for team sigmas CMPUT 301 project.
     * [UML Class Diagrams](https://github.com/CMPUT301F25sigmas/sigmas-project/wiki/UML-Class-diagram)
     * [Updated Storyboard and Mockups](https://github.com/CMPUT301F25sigmas/sigmas-project/wiki/UI-Mockup-and-Storyboard-(Project-Part-3))
 * Part 4
-    * 
+    * [User Stories Implemented](https://github.com/CMPUT301F25sigmas/sigmas-project/wiki/Final-Checkpoint-Milestone) 
 
 # Acknowledgements
 This Project used the following Third-Party resources:

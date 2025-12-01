@@ -44,9 +44,9 @@ This Project used the following Third-Party resources:
   * [Link to the Github Page](https://github.com/zxing/zxing)
   * Licence: Apache 2.0
 * Mockitio: A mocking framework for testing
-   [Link to Github page](https://github.com/mockito/mockito.git)
-   [Link to Mockito](https://site.mockito.org/)
-   License: MIT
+   * [Link to Github page](https://github.com/mockito/mockito.git)
+   * [Link to Mockito](https://site.mockito.org/)
+   * License: MIT
 * Google Maps SDK for Android: Provides mapping and location services for this application.  
   * [Link to the Documentation](https://developers.google.com/maps/documentation/android-sdk)  
   * License: Google Maps Platform Terms of Service  

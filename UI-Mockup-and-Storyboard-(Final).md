@@ -1,21 +1,7 @@
 
 ###  This Wiki page displays the UI layouts for Atlas Events. 
 ----------------------------
-
-# **Organiser UI Notes**
-
-
-
-# **Organiser flow**
-
-
-# **Organiser Storyboard**
-
------------------------------------
-
-
 # **Entrant UI Notes**
-
 
 When a user signs in they are brought to the entrant dashboard. The entrant's dashboard side navigation rail has different functions. A search icon, a QR scanner and notification history and invites. The search page shows all events that are available to sign up for. Search functionality allows the users to search for titles or key terms.
 
@@ -30,19 +16,19 @@ Tapping on the event card takes the entrant to an event detail page where he can
 <img width="167" height="372" alt="image" src="https://github.com/user-attachments/assets/3e68007a-c486-4d79-a0b1-1e36400179ff" />
 <img width="167" height="372" alt="image" src="https://github.com/user-attachments/assets/cb0487f1-975d-4b34-9926-cfbc9b50de65" />
 
-
-
-
-
 # **Entrant Storyboard**
 -----------------------------------------------
-
 
 <img width="2899" height="1000" alt="UI mockup   Storyboard sequences (1)" src="https://github.com/user-attachments/assets/9a5e24a2-ebf6-4cb6-8999-c5c614769c7f" />
 
 
 ### [Figma Link](https://www.figma.com/design/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=741-936&t=eMf4bwRFjNAftnrC-1)
+-----------------------------------
+# **Organiser UI Notes**
 
+# **Organiser Storyboard**
+
+-----------------------------------
 # **Admin UI Notes**
 
 
@@ -53,9 +39,9 @@ Tapping on the event card takes the entrant to an event detail page where he can
 
 -----------------------------------------
 
-[CLICK HERE TO SEE THE FIRST UI MOCKUP AND STORYBOARD](https://github.com/CMPUT301F25sigmas/sigmas-project/wiki/UI-Mockup-and-Storyboard)
+[Click here to see the first UI mockup and storyboard](https://github.com/cmput301f25sigmas/sigmas-project/wiki/ui-mockup-and-storyboard)
 
-[CLICK HERE TO SEE THE SECOND UI MOCKUP AND STORYBOARD](https://github.com/CMPUT301F25sigmas/sigmas-project/wiki/UI-Mockup-and-Storyboard-(Final))
+[Click here to see the second UI mockup and storyboard](https://github.com/cmput301f25sigmas/sigmas-project/wiki/ui-mockup-and-storyboard-(final))
 
 
 

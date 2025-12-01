@@ -32,6 +32,16 @@ Tapping on the event card takes the entrant to an event detail page where he can
 # **Admin UI Notes**
 
 
+<img width="180" height="400" alt="Screenshot_20251130_222718" src="https://github.com/user-attachments/assets/7bd8b261-160d-4623-a10f-5ec1356799c0" />
+<img width="180" height="400" alt="Screenshot_20251130_223057" src="https://github.com/user-attachments/assets/96c0de21-bf85-4473-b261-d28594ee4686" />
+<img width="180" height="400" alt="Screenshot_20251130_223110" src="https://github.com/user-attachments/assets/bfd586b3-a7ae-44be-a589-4e52796893b6" />
+<img width="180" height="400" alt="Screenshot_20251130_224257" src="https://github.com/user-attachments/assets/4bdc9e03-ab6e-415c-a7f3-d86f2911e142" />
+<img width="180" height="400" alt="Screenshot_20251130_223118" src="https://github.com/user-attachments/assets/ca29ac54-ed9e-4a22-b166-a518c6c164e1" />
+<img width="180" height="400" alt="Screenshot_20251130_223125" src="https://github.com/user-attachments/assets/10615655-33e1-4fde-a919-5fc03bbaa5d9" />
+<img width="180" height="400" alt="Screenshot_20251130_223135" src="https://github.com/user-attachments/assets/2033d66b-c9f2-4e8b-9b76-62d59fd7b52c" />
+<img width="180" height="400" alt="Screenshot_20251130_223254" src="https://github.com/user-attachments/assets/14b949a1-83a0-407a-8e5c-c418ffca3ea5" />
+<img width="180" height="400" alt="Screenshot_20251130_223259" src="https://github.com/user-attachments/assets/0fc5f807-dc0d-47d2-b415-d579f9dc80fc" />
+<img width="180" height="400" alt="Screenshot_20251130_222624" src="https://github.com/user-attachments/assets/f202f910-9442-4c6c-be02-aa67eae0eff0" />
 
 
 # **Admin Storyboard**
@@ -41,7 +51,7 @@ Tapping on the event card takes the entrant to an event detail page where he can
 
 [Click here to see the first UI mockup and storyboard](https://github.com/cmput301f25sigmas/sigmas-project/wiki/ui-mockup-and-storyboard)
 
-[Click here to see the second UI mockup and storyboard](https://github.com/cmput301f25sigmas/sigmas-project/wiki/ui-mockup-and-storyboard-(final))
+[Click here to see the second UI mockup and storyboard](https://github.com/CMPUT301F25sigmas/sigmas-project/wiki/UI-Mockup-and-Storyboard-(Project-Part-3))
 
 
 

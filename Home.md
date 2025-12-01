@@ -43,4 +43,8 @@ This Project used the following Third-Party resources:
 * ZXing: A Barcode Scanning Library
   * [Link to the Github Page](https://github.com/zxing/zxing)
   * Licence: Apache 2.0
+* Google Maps SDK for Android*: Provides mapping and location services for this application.  
+  * [Link to the Documentation](https://developers.google.com/maps/documentation/android-sdk)  
+  * License: Google Maps Platform Terms of Service  
+
 

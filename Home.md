@@ -28,6 +28,7 @@ This is the wiki for team sigmas CMPUT 301 project.
     * [Updated Storyboard and Mockups](https://github.com/CMPUT301F25sigmas/sigmas-project/wiki/UI-Mockup-and-Storyboard-(Project-Part-3))
 * Part 4
     * [User Stories Implemented](https://github.com/CMPUT301F25sigmas/sigmas-project/wiki/Final-Checkpoint-Milestone) 
+    * [Updated Storyboard and Mockups](https://github.com/CMPUT301F25sigmas/sigmas-project/wiki/UI-Mockup-and-Storyboard-(Final))
 
 # Acknowledgements
 This Project used the following Third-Party resources:

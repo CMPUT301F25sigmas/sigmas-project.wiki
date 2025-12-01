@@ -46,12 +46,15 @@ When a user signs in they are brought to the entrant dashboard. The entrant's da
 
 Tapping on the event card takes the entrant to an event detail page where he can leave the waitlist or opt out of notifications. There is also an edit profile page.
 
-<img width="167" height="372" alt="image" src="https://github.com/user-attachments/assets/c32b569e-bf24-4bca-bd78-f5537335ffaf" />
 <img width="167" height="372" alt="image" src="https://github.com/user-attachments/assets/95570123-c6d8-4896-9710-a3664a1053c4" />
+<img width="167" height="372" alt="image" src="https://github.com/user-attachments/assets/c32b569e-bf24-4bca-bd78-f5537335ffaf" />
 <img width="167" height="372" alt="image" src="https://github.com/user-attachments/assets/f6584d09-5ca7-4011-9c2d-87cc8a0e0e23" />
 <img width="167" height="372" alt="image" src="https://github.com/user-attachments/assets/7dfabfcd-6a6c-4235-a1b6-e41ccbf82cf1" />
 <img width="167" height="372" alt="image" src="https://github.com/user-attachments/assets/8d558791-220e-428a-a18a-07317a45e1b7" />
+<img width="363" height="803" alt="image" src="https://github.com/user-attachments/assets/b00025f4-cd8f-4cfe-92dc-9cc755b88f23" />
 <img width="167" height="372" alt="image" src="https://github.com/user-attachments/assets/3e68007a-c486-4d79-a0b1-1e36400179ff" />
+<img width="375" height="819" alt="image" src="https://github.com/user-attachments/assets/cb0487f1-975d-4b34-9926-cfbc9b50de65" />
+
 
 
 1-936&t=eMf4bwRFjNAftnrC-1)

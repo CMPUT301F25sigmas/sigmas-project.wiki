@@ -20,3 +20,6 @@ Stories implemented:
 * [US 03.05.01 As an administrator, I want to browse profiles](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/34)
 * [US 03.06.01 As an administrator, I want to browse images](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/36)
 * [US 03.07.01 As an administrator, I want to remove organizers who violate policy](https://github.com/CMPUT301F25sigmas/sigmas-project/issues/44)
+
+Note:
+* Please use the admin key 123456 to sign up as an admin.

@@ -25,6 +25,8 @@ Tapping on the event card takes the entrant to an event detail page where he can
 ### [Figma Link](https://www.figma.com/design/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=741-936&t=eMf4bwRFjNAftnrC-1)
 -----------------------------------
 # **Organiser UI Notes**
+When a user signs in as organizer, they are brought to the my events page which showcases their created events. Each event on this page has an edit icon which leads to the edit event page for that event when clicked and clicking the event card itself leads to the manage event page for that event. The side navigation rail has different functions. There's a switch view button, which switches to entrant view, a profile button, which leads to the edit profile page, a my events button, which leads to the my events page, a create event button, which leads to the create events page, a notifications button, which leads to the notifications center page and a logout button. The user can create an event on the create events page. On the notifications center page, the user gets a card view of all their events, clicking on an event cards leads to the compose notifications page for that event. There's also a notifications history button on the page which leads to a history of notifications sent out by the user. The logout button simply logs the user out.
+
 <img width="180" height="400" alt="Screenshot_20251130_231543" src="https://github.com/user-attachments/assets/8754dfee-e25f-4bcf-a563-9c717a7294da" />
 <img width="180" height="400" alt="Screenshot_20251130_231648" src="https://github.com/user-attachments/assets/e7ae6c5c-8f80-4648-ab87-5680f728b57e" />
 <img width="180" height="400" alt="Screenshot_20251130_231656" src="https://github.com/user-attachments/assets/151498a8-369f-403a-9e03-aef6007ebfbb" />
@@ -43,7 +45,7 @@ Tapping on the event card takes the entrant to an event detail page where he can
 
 -----------------------------------
 # **Admin UI Notes**
-When a user signs in as admin, they are brought to the events page. The admin's dashboard side navigation rail has different functions. There's an images button, which leads to the images page, a profiles button, which leads to the profiles page, a notifications button, which leads to the notifications logs page and a logout button. Each of the events, images and profiles pages have a dropdown menu for each item. Each dropdown menu contains an option to view details or remove the entity. The view details button takes to the dedicated details page for each entity. The logout button simply logs the user out.
+When a user signs in as admin, they are brought to the events page. The admin's dashboard side navigation rail has different functions. There's an events button, which leads to the events page, an images button, which leads to the images page, a profiles button, which leads to the profiles page, a notifications button, which leads to the notifications logs page and a logout button. Each of the events, images and profiles pages have a dropdown menu for each item. Each dropdown menu contains an option to view details or remove the entity. The view details button takes to the dedicated details page for each entity. The logout button simply logs the user out.
 
 <img width="180" height="400" alt="Screenshot_20251130_222624" src="https://github.com/user-attachments/assets/f202f910-9442-4c6c-be02-aa67eae0eff0" />
 <img width="180" height="400" alt="Screenshot_20251130_222718" src="https://github.com/user-attachments/assets/7bd8b261-160d-4623-a10f-5ec1356799c0" />

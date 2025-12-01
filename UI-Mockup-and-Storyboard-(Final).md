@@ -36,6 +36,10 @@ Tapping on the event card takes the entrant to an event detail page where he can
 <img width="180" height="400" alt="Screenshot_20251130_231747" src="https://github.com/user-attachments/assets/27ac2e6a-feba-4527-974a-078de246ef6f" />
 
 # **Organiser Storyboard**
+<img width="3656" height="4043" alt="UI mockup   Storyboard sequences (2)" src="https://github.com/user-attachments/assets/fe2e8c76-058f-48af-bd26-863a69eb53b2" />
+
+
+### [Figma Link](https://www.figma.com/design/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=767-2&p=f&t=eAnbxzcNR2sFLxj1-0)
 
 -----------------------------------
 # **Admin UI Notes**

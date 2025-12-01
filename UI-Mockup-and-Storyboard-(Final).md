@@ -65,7 +65,7 @@ Tapping on the event card takes the entrant to an event detail page where he can
 <img width="2883" height="800" alt="UI mockup   Storyboard sequences" src="https://github.com/user-attachments/assets/cf18e031-4fb4-4409-8dbf-58d0a6c340cc" />
 
 
-### [Figma Link](https://www.figma.com/design/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=74
+### [Figma Link](https://www.figma.com/design/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=741-936&t=eMf4bwRFjNAftnrC-1)
 
 # **Admin UI Notes**
 

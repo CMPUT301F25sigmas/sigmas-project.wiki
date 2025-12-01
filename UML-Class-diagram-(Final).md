@@ -1,4 +1,4 @@
-If the resolution is not clear, please click on the link below get a pdf document
+If the resolution is not clear, please click on the link below get a PDF document
 <br>
 [Atlas UML](https://github.com/user-attachments/files/23863680/Atlas.UML-1.pdf)
 

@@ -45,7 +45,7 @@ Tapping on the event card takes the entrant to an event detail page where he can
 
 
 # **Admin Storyboard**
-
+<img width="900" height="1000" alt="UI mockup   Storyboard sequences (1)" src="https://github.com/user-attachments/assets/f30df6a9-af8b-4d52-b870-3851af626ec0" />
 
 -----------------------------------------
 

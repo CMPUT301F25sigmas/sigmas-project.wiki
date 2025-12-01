@@ -47,7 +47,7 @@ When a user signs in as admin, they are brought to the events page. The admin's 
 
 # **Admin Storyboard**
 <img width="900" height="1000" alt="UI mockup   Storyboard sequences (1)" src="https://github.com/user-attachments/assets/f30df6a9-af8b-4d52-b870-3851af626ec0" />
-
+### [Figma Link](https://www.figma.com/design/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=761-6&p=f&t=eAnbxzcNR2sFLxj1-0)
 -----------------------------------------
 
 [Click here to see the first UI mockup and storyboard](https://github.com/cmput301f25sigmas/sigmas-project/wiki/ui-mockup-and-storyboard)

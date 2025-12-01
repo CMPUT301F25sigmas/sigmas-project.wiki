@@ -25,6 +25,15 @@ Tapping on the event card takes the entrant to an event detail page where he can
 ### [Figma Link](https://www.figma.com/design/RHM7ZRqh6uYWaxZME1ahVF/UI-mockup---Storyboard-sequences?node-id=741-936&t=eMf4bwRFjNAftnrC-1)
 -----------------------------------
 # **Organiser UI Notes**
+<img width="180" height="400" alt="Screenshot_20251130_231543" src="https://github.com/user-attachments/assets/8754dfee-e25f-4bcf-a563-9c717a7294da" />
+<img width="180" height="400" alt="Screenshot_20251130_231648" src="https://github.com/user-attachments/assets/e7ae6c5c-8f80-4648-ab87-5680f728b57e" />
+<img width="180" height="400" alt="Screenshot_20251130_231656" src="https://github.com/user-attachments/assets/151498a8-369f-403a-9e03-aef6007ebfbb" />
+<img width="180" height="400" alt="Screenshot_20251130_231708" src="https://github.com/user-attachments/assets/04005d5d-744f-4b96-9aee-f73272bb70cc" />
+<img width="180" height="400" alt="Screenshot_20251130_231715" src="https://github.com/user-attachments/assets/643802f3-1ba9-4872-abf8-b7e89eef2678" />
+<img width="180" height="400" alt="Screenshot_20251130_231726" src="https://github.com/user-attachments/assets/95cced84-66f0-4147-900d-1bb965ee627b" />
+<img width="180" height="400" alt="Screenshot_20251130_231729" src="https://github.com/user-attachments/assets/b6f6f68b-0af6-47a9-bfd2-736b2f22edad" />
+<img width="180" height="400" alt="Screenshot_20251130_231736" src="https://github.com/user-attachments/assets/bae11fe5-1708-46b1-94fd-b034218f94ac" />
+<img width="180" height="400" alt="Screenshot_20251130_231747" src="https://github.com/user-attachments/assets/27ac2e6a-feba-4527-974a-078de246ef6f" />
 
 # **Organiser Storyboard**
 
